@@ -2,7 +2,7 @@
 
 A sci-fi heads-up display as your macOS wallpaper: system load, Claude Code usage and sessions, a 3D printer, GitHub
 traffic and the weather, live on the desktop behind your windows. It's part of setting up the workbench for my
-[robotics capstones](https://github.com/Morante-robotics/robotics-capstones), and I built it with Claude Code.
+[robotics capstones](https://github.com/Morante-robotics#the-path), and I built it with Claude Code.
 
 ![The HUD running with demo data](docs/hud.gif)
 
